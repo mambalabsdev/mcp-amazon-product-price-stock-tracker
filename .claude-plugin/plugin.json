@@ -1,0 +1,48 @@
+{
+  "name": "mamba-amazon-product-price-stock-tracker",
+  "displayName": "Amazon Product, Price, and Stock Tracker",
+  "version": "1.0.3",
+  "description": "MCP server for Amazon Product, Price, and Stock Tracker. Amazon price, stock, seller, and rating by ASIN or URL on 9 marketplaces, with change rows between runs. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/amazon-product-price-stock-tracker",
+  "repository": "https://github.com/mambalabsdev/mcp-amazon-product-price-stock-tracker",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "amazon",
+    "amazon-scraper",
+    "price-tracker",
+    "asin",
+    "ecommerce",
+    "stock-monitor"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/amazon-product-price-stock-tracker",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-amazon-product-price-stock-tracker/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-amazon-product-price-stock-tracker": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-amazon-product-price-stock-tracker@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
