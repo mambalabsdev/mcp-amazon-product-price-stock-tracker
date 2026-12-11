@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Amazon Product, Price, and Stock Tracker actor on Apify. Read Amazon prices and stock by ASIN or URL and get change rows between runs.
 
+![Amazon Product, Price, and Stock Tracker output sample](docs/screenshots/amazon-product-price-stock-tracker.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
